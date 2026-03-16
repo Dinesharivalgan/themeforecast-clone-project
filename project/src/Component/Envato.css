@@ -1,0 +1,148 @@
+.overall{
+    height: 350px;
+}
+  
+
+.envato {
+    background-color: #262626;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.envato-img {
+    width: 150px;
+   
+}
+
+.button {
+
+    width: max-content;
+    height: max-content;
+    background-color: #7AA93C;
+    border-radius: 20px;
+}
+
+.buynow {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.blue{
+    background-color: #1C799B;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content:space-evenly;
+}
+
+
+
+.location{
+    width: 30px;
+    height:30px;
+}
+.order{
+    display: flex;
+    
+
+}
+
+.option{
+    background-color: #1C799B;
+    color: white;
+}
+.option:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.market{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+
+
+}
+.all{display: flex;
+justify-content: space-between;
+align-items: center;
+/* padding: 0px 0px 0px 20px; */
+}
+
+
+.categories{
+    font-size: 25px;
+    border: none;
+}
+
+ .categories:hover{
+    cursor: pointer;
+ }
+
+.search{
+    font-style: italic;
+    width: 850px;
+    height: 55px;
+}
+
+.profile{
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+}
+.profile:hover{
+    cursor: pointer;
+    color: #1C799B;
+}
+
+.home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ 
+
+}
+.browse{
+ background-color: #2ABC79;
+ font-size: 45px;
+ height: 85px;
+ border-radius: 20px;
+ color: white;
+ border: none;
+}
+
+.browse:hover{
+    cursor: pointer;
+    
+}
+
+
+.shop{
+  font-size: 25px;
+  border-style: none;
+
+}
+
+.shop:hover{
+    cursor: pointer;
+    color:  #1C799B;
+}
+
+.contact{
+    
+}
+.help{
+    font-weight: 600;
+    font-size: 25px;
+}
+.number{
+    color: #1C799B;
+}
+.help:hover{
+    cursor: pointer;
+}

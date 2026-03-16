@@ -1,0 +1,118 @@
+.foue{
+    height: 250px;
+display: flex;
+justify-content: space-between;
+overflow: hidden;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    animation: swipe 2s ease-out;
+    overflow: hidden;
+}
+
+.promotion-one {
+    width: 400px;
+    height: 300px;
+    border: 1px solid none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(https://wowtheme7.com/tf/marketpro/assets/images/thumbs/promotional-banner-img1.png);
+    
+}
+
+.promotion-two {
+    width: 400px;
+    height: 300px;
+    border: 1px solid none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(https://wowtheme7.com/tf/marketpro/assets/images/thumbs/promotional-banner-img2.png);
+}
+
+.promotion-three {
+    width: 400px;
+    height: 300px;
+    border: 1px solid none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(https://wowtheme7.com/tf/marketpro/assets/images/thumbs/promotional-banner-img3.png);
+}
+
+
+.promotion-four {
+    width: 400px;
+    height: 300px;
+    border: 1px solid none;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(https://wowtheme7.com/tf/marketpro/assets/images/thumbs/promotional-banner-img4.png);
+}
+
+
+.everyday {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.start {
+    font-size: 20px;
+    font-style: italic;
+}
+
+.dollar {
+    color: red;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400px;
+}
+
+.now{
+    background-color: #1C799B;
+    border-radius: 20px;
+    width: 150px;
+    height: 50px;
+    border-style: none;
+}
+
+.shop-now {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+
+
+@keyframes swipe{
+    0%{
+        transform: translateY(30px);
+        opacity: 0px;
+    
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

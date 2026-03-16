@@ -1,0 +1,38 @@
+.third
+{height: 250px;
+display: flex;
+justify-content: space-between;
+overflow: hidden;}
+  
+.meat{
+    display: flex;
+    justify-content: space-between;
+    gap: 7%;
+    
+}
+.milk{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.food{
+    background-color: #d1fad3;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.food:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    
+}
+.products{
+/* margin-left: 10%;
+margin-top: 15%; */
+/* align-items: center;
+justify-content: center; */
+}
